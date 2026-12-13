@@ -6,7 +6,6 @@ import { WebSocketServer } from "ws";
 import crypto from "node:crypto";
 
 const publicDir = __dirname;
-const publicDir = path.join(__dirname, "public");
 const mime = {".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json"};
 const server = http.createServer((req,res) => {
   const pathname = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
