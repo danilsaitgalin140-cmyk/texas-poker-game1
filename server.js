@@ -5,6 +5,11 @@ import { fileURLToPath } from "node:url";
 import { WebSocketServer } from "ws";
 import crypto from "node:crypto";
 
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
 const publicDir = __dirname;
 const mime = {".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json"};
 const server = http.createServer((req,res) => {
